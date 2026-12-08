@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100-Repetition 40-Day Mantra Sankalpa Checklist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+          },
+          colors: {
+            sand: {
+              50: '#FAF7F2',
+              100: '#F4EFE6',
+              200: '#E7DEC8',
+              300: '#D5C7A9',
+            },
+            indigoInk: {
+              900: '#1E2235',
+              800: '#2D324D',
+              600: '#525875',
+            },
+            saffron: {
+              50: '#FFFBEB',
+              100: '#FEF3C7',
+              500: '#F59E0B',
+              600: '#D97706',
+              700: '#B45309',
+            },
+            emeraldSage: {
+              50: '#ECFDF5',
+              100: '#D1FAE5',
+              600: '#059669',
+              700: '#047857',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Smooth custom scrollbar and subtle transitions */
+    html {
+      scroll-behavior: smooth;
+      background-color: #FAF7F2;
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.35);
+      }
+      70% {
+        box-shadow: 0 0 0 10px rgba(217, 119, 6, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(217, 119, 6, 0);
+      }
+    }
+
+    .highlight-pulse {
+      animation: pulse-ring 1.6s ease-out 2;
+    }
+
+    /* Clean print styling for Export / Print Checklist */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #111827 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .sticky-dashboard {
+        position: static !important;
+        box-shadow: none !important;
+        border: 1px solid #E5E7EB !important;
+      }
+      .day-card {
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1px solid #D1D5DB !important;
+        margin-bottom: 8px !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-sand-50 text-indigoInk-900 font-sans antialiased min-h-screen selection:bg-saffron-100 selection:text-saffron-700">
+
+  <!-- Main Wrapper -->
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-20 pt-6 sm:pt-10">
+
+    <!-- Header Section -->
+    <header class="text-center mb-6 sm:mb-8">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-saffron-100/80 text-saffron-700 text-xs font-semibold tracking-wide uppercase mb-3 border border-saffron-500/20">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <span>40-Day Sankalpa Tracker • Dec 12, 2026 – Jan 20, 2027</span>
+      </div>
+      <h1 class="font-serif text-2xl sm:text-4xl font-bold text-indigoInk-900 tracking-tight">
+        100-Repetition Mantra Checklist
+      </h1>
+      <p class="mt-2 text-sm sm:text-base text-indigoInk-600 max-w-2xl mx-auto leading-relaxed">
+        2 repetitions on Sun, Mon, Wed, Thu &amp; Fri (28 days = 56), and 3–4 repetitions on Tuesdays &amp; Saturdays (12 days = 44), calibrated to reach <strong class="font-semibold text-indigoInk-900">exactly 100</strong> by Day 40.
+      </p>
+    </header>
+
+    <!-- Sticky Progress & Summary Dashboard -->
+    <section aria-label="Progress Summary" class="sticky-dashboard sticky top-2 z-30 bg-white/95 backdrop-blur-md rounded-2xl shadow-md shadow-sand-300/40 border border-sand-200 p-4 sm:p-5 mb-6 transition-all">
+      <!-- Top Metrics Row -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 items-center">
+        <!-- Repetitions Completed -->
+        <div class="bg-sand-50/80 rounded-xl p-3 border border-sand-200/80">
+          <div class="flex items-baseline justify-between">
+            <span class="text-xs font-medium uppercase tracking-wider text-indigoInk-600">Repetitions</span>
+            <span id="repPercentBadge" class="text-xs font-bold text-saffron-700 bg-saffron-100 px-2 py-0.5 rounded-full">0%</span>
+          </div>
+          <div class="mt-1 flex items-baseline gap-1.5">
+            <span id="completedRepsCount" class="text-2xl sm:text-3xl font-bold text-indigoInk-900">0</span>
+            <span class="text-sm font-medium text-indigoInk-600">/ <span id="plannedTotalInline">100</span></span>
+          </div>
+        </div>
+
+        <!-- Days Completed -->
+        <div class="bg-sand-50/80 rounded-xl p-3 border border-sand-200/80">
+          <div class="flex items-baseline justify-between">
+            <span class="text-xs font-medium uppercase tracking-wider text-indigoInk-600">Days Complete</span>
+            <span id="tueSatDoneBadge" class="text-xs font-medium text-indigoInk-600">0/12 Tue &amp; Sat</span>
+          </div>
+          <div class="mt-1 flex items-baseline gap-1.5">
+            <span id="completedDaysCount" class="text-2xl sm:text-3xl font-bold text-indigoInk-900">0</span>
+            <span class="text-sm font-medium text-indigoInk-600">/ 40 days</span>
+          </div>
+        </div>
+
+        <!-- Next Upcoming Day & Jump Action -->
+        <div class="bg-saffron-50/70 rounded-xl p-3 border border-saffron-500/25 flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-saffron-700">Up Next</span>
+            <span id="nextDayRepPill" class="text-[11px] font-semibold bg-white text-saffron-700 px-2 py-0.5 rounded-full border border-saffron-500/25">
+              4 reps
+            </span>
+          </div>
+          <div class="mt-1.5 flex items-center justify-between gap-2">
+            <div id="nextUpcomingText" class="text-xs sm:text-sm font-semibold text-indigoInk-900 truncate">
+              Day 1 • Sat, Dec 12
+            </div>
+            <button
+              id="jumpNextBtn"
+              type="button"
+              class="no-print shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-saffron-600 hover:bg-saffron-700 active:scale-[0.98] text-white text-xs font-semibold shadow-sm transition cursor-pointer"
+              title="Scroll to next unfinished day"
+            >
+              <span>Jump</span>
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 5v14M19 12l-7 7-7-7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smooth Progress Bar -->
+      <div class="mt-3.5">
+        <div class="w-full h-2.5 bg-sand-200/80 rounded-full overflow-hidden">
+          <div
+            id="progressBarFill"
+            class="h-full bg-gradient-to-r from-saffron-500 via-saffron-600 to-emeraldSage-600 rounded-full transition-all duration-500 ease-out"
+            style="width: 0%"
+          ></div>
+        </div>
+      </div>
+
+      <!-- Celebratory 100/100 Banner (Hidden until 100/100 completed) -->
+      <div
+        id="celebrationBanner"
+        class="hidden mt-3.5 rounded-xl bg-gradient-to-r from-emeraldSage-50 via-saffron-50 to-emeraldSage-50 border border-emeraldSage-600/30 p-3.5 text-center transition-all"
+      >
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-2 text-emeraldSage-700">
+          <span class="text-lg" aria-hidden="true">🪷✨</span>
+          <p class="text-sm font-semibold">
+            Sankalpa Complete! You have fulfilled all <span id="celebrationTargetCount">100</span> mantra repetitions across your 40-day discipline.
+          </p>
+          <span class="text-lg" aria-hidden="true">✨🪷</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls Bar: Schedule Presets, Filters & Utility Actions -->
+    <section aria-label="Schedule Presets and Filters" class="no-print bg-white rounded-2xl border border-sand-200 shadow-sm p-4 sm:p-5 mb-6 space-y-4">
+      <!-- Top Row: Preset Selector + Planned Total Status Badge -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-4 border-b border-sand-200/80">
+        <div class="flex-1">
+          <label for="presetSelector" class="block text-xs font-semibold uppercase tracking-wider text-indigoInk-600 mb-1.5">
+            100-Repetition Distribution Preset
+          </label>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2.5">
+            <select
+              id="presetSelector"
+              class="w-full sm:w-auto sm:min-w-[300px] rounded-xl border border-sand-300 bg-sand-50/60 px-3.5 py-2.5 text-sm font-medium text-indigoInk-900 focus:outline-none focus:ring-2 focus:ring-saffron-500/40 focus:border-saffron-600 transition cursor-pointer"
+            >
+              <option value="balanced">Balanced Tue/Sat Boost = 100 (Default)</option>
+              <option value="allSaturdays">All Saturdays + 2 Tuesdays = 100</option>
+              <option value="finalWeeks">Final Weeks Boost = 100</option>
+              <option value="custom">Custom Make-Up Mode (Manual +/-)</option>
+            </select>
+
+            <!-- Live Planned Total Status Badge -->
+            <div
+              id="plannedTotalBadge"
+              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition self-start sm:self-auto bg-emeraldSage-50 text-emeraldSage-700 border-emeraldSage-600/30"
+            >
+              <span id="plannedStatusDot" class="w-2 h-2 rounded-full bg-emeraldSage-600"></span>
+              <span id="plannedTotalText">Planned Total: 100 / 100</span>
+            </div>
+          </div>
+          <p id="presetDescription" class="mt-2 text-xs text-indigoInk-600 leading-relaxed">
+            First 4 Saturdays (Dec 12, Dec 19, Dec 26, Jan 2) &amp; first 4 Tuesdays (Dec 15, Dec 22, Dec 29, Jan 5) have 4 reps (+8); remaining 2 Saturdays &amp; 2 Tuesdays have 3 reps; all 28 other days have 2 reps.
+          </p>
+        </div>
+
+        <!-- Export / Print & Reset Buttons -->
+        <div class="flex items-center gap-2 self-start md:self-end shrink-0">
+          <button
+            id="printBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-sand-300 bg-white hover:bg-sand-50 text-indigoInk-800 text-xs font-semibold transition cursor-pointer"
+          >
+            <svg class="w-4 h-4 text-indigoInk-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Export / Print</span>
+          </button>
+          <button
+            id="resetBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-rose-200 bg-rose-50/70 hover:bg-rose-100 text-rose-700 text-xs font-semibold transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+              <path d="M3 3v5h5"></path>
+            </svg>
+            <span>Reset</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Row: Filter Tabs & Quick Search/Notes Toggle -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div role="tablist" aria-label="Filter days" class="flex flex-wrap items-center gap-1.5">
+          <button
+            type="button"
+            data-filter="all"
+            class="filter-tab px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer bg-indigoInk-900 text-white shadow-sm"
+          >
+            All (40)
+          </button>
+          <button
+            type="button"
+            data-filter="tuesat"
+            class="filter-tab px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer bg-sand-100 text-indigoInk-800 hover:bg-sand-200/70"
+          >
+            Tue &amp; Sat (12)
+          </button>
+          <button
+            type="button"
+            data-filter="remaining"
+            class="filter-tab px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer bg-sand-100 text-indigoInk-800 hover:bg-sand-200/70"
+          >
+            Remaining (<span id="remainingTabCount">40</span>)
+          </button>
+          <button
+            type="button"
+            data-filter="completed"
+            class="filter-tab px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer bg-sand-100 text-indigoInk-800 hover:bg-sand-200/70"
+          >
+            Completed (<span id="completedTabCount">0</span>)
+          </button>
+        </div>
+
+        <button
+          id="toggleNotesBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigoInk-600 hover:text-indigoInk-900 px-3 py-2 rounded-xl hover:bg-sand-100 transition self-start sm:self-auto cursor-pointer"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span id="toggleNotesLabel">Show Daily Notes</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Checklist Container -->
+    <main id="checklistContainer" class="space-y-3" aria-label="40-Day Mantra Repetition Schedule">
+      <!-- Day cards rendered dynamically by JavaScript -->
+    </main>
+
+    <!-- Footer Summary -->
+    <footer class="mt-10 pt-6 border-t border-sand-200 text-center text-xs text-indigoInk-600 space-y-1">
+      <p class="font-medium text-indigoInk-800">
+        40-Day Window: Saturday, December 12, 2026 (Day 1) → Wednesday, January 20, 2027 (Day 40)
+      </p>
+      <p>
+        All progress, presets, custom make-up adjustments, and notes are automatically saved in your browser.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Custom Confirmation Modal (Replaces window.confirm) -->
+  <div
+    id="resetModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resetModalTitle"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-indigoInk-900/50 backdrop-blur-xs p-4"
+  >
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-sand-200">
+      <div class="flex items-center gap-3 text-rose-700 mb-3">
+        <div class="w-10 h-10 rounded-full bg-rose-100 flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+        </div>
+        <h2 id="resetModalTitle" class="text-lg font-bold text-indigoInk-900">Reset Checklist Progress?</h2>
+      </div>
+      <p class="text-sm text-indigoInk-600 leading-relaxed mb-5">
+        This will clear all completed mantra repetitions and daily notes, and restore the default <strong>Balanced Tue/Sat Boost = 100</strong> schedule.
+      </p>
+      <div class="flex items-center justify-end gap-2.5">
+        <button
+          id="cancelResetBtn"
+          type="button"
+          class="px-4 py-2.5 rounded-xl border border-sand-300 bg-white hover:bg-sand-50 text-indigoInk-800 text-xs font-semibold transition cursor-pointer"
+        >
+          Keep Progress
+        </button>
+        <button
+          id="confirmResetBtn"
+          type="button"
+          class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold shadow-sm transition cursor-pointer"
+        >
+          Yes, Reset Everything
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300"
+  >
+    <div class="bg-indigoInk-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-saffron-500"></span>
+      <span id="toastMessage">Saved</span>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * 40-Day Mantra Repetition Sankalpa Application
+     * Exact Window: Saturday, Dec 12, 2026 (Day 1) to Wednesday, Jan 20, 2027 (Day 40)
+     */
+
+    const STORAGE_KEY = 'mantra_sankalpa_40day_v1';
+
+    const PRESET_INFO = {
+      balanced: {
+        label: 'Balanced Tue/Sat Boost = 100 (Default)',
+        description:
+          'First 4 Saturdays (Dec 12, Dec 19, Dec 26, Jan 2) & first 4 Tuesdays (Dec 15, Dec 22, Dec 29, Jan 5) have 4 reps (+8); remaining 2 Saturdays & 2 Tuesdays have 3 reps; all 28 other days have 2 reps.'
+      },
+      allSaturdays: {
+        label: 'All Saturdays + 2 Tuesdays = 100',
+        description:
+          'All 6 Saturdays have 4 reps (24), first 2 Tuesdays (Dec 15, Dec 22) have 4 reps (8), remaining 4 Tuesdays have 3 reps (12), and all 28 other days have 2 reps (56) = 100.'
+      },
+      finalWeeks: {
+        label: 'Final Weeks Boost = 100',
+        description:
+          'First 2 Saturdays (Dec 12, Dec 19) & first 2 Tuesdays (Dec 15, Dec 22) have 3 reps; last 4 Saturdays & last 4 Tuesdays have 4 reps; all 28 other days have 2 reps = 100.'
+      },
+      custom: {
+        label: 'Custom Make-Up Mode (Manual +/-)',
+        description:
+          'Use the − and + controls on any day to adjust its target repetitions (0 to 12) and rebalance missed days while keeping your Planned Total at 100.'
+      }
+    };
+
+    const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+    /**
+     * Generates the exact 40 calendar days from Dec 12, 2026 to Jan 20, 2027
+     * using UTC calendar arithmetic to avoid any timezone or DST drift.
+     */
+    function generateBaseCalendar() {
+      const days = [];
+      let tueCount = 0;
+      let satCount = 0;
+
+      for (let i = 0; i < 40; i++) {
+        const dt = new Date(Date.UTC(2026, 11, 12 + i)); // Month 11 = December
+        const year = dt.getUTCFullYear();
+        const monthIndex = dt.getUTCMonth();
+        const dateNum = dt.getUTCDate();
+        const dow = dt.getUTCDay(); // 0 = Sun, 2 = Tue, 6 = Sat
+
+        const isTuesday = dow === 2;
+        const isSaturday = dow === 6;
+        const isTueOrSat = isTuesday || isSaturday;
+
+        if (isTuesday) tueCount++;
+        if (isSaturday) satCount++;
+
+        const isoDate = `${year}-${String(monthIndex + 1).padStart(2, '0')}-${String(dateNum).padStart(2, '0')}`;
+        const formattedDate = `${MONTHS[monthIndex]} ${dateNum}, ${year}`;
+        const shortDate = `${MONTHS[monthIndex]} ${dateNum}`;
+
+        days.push({
+          dayNumber: i + 1,
+          isoDate,
+          formattedDate,
+          shortDate,
+          weekday: WEEKDAYS[dow],
+          dow,
+          isTuesday,
+          isSaturday,
+          isTueOrSat,
+          tueOrdinal: isTuesday ? tueCount : null,
+          satOrdinal: isSaturday ? satCount : null
+        });
+      }
+
+      return days;
+    }
+
+    const BASE_DAYS = generateBaseCalendar();
+
+    /**
+     * Computes target repetitions per day for a given preset.
+     */
+    function getPresetTargets(presetKey) {
+      return BASE_DAYS.map((day) => {
+        if (!day.isTueOrSat) return 2;
+
+        if (presetKey === 'balanced') {
+          // First 4 Saturdays (satOrdinal 1..4) & first 4 Tuesdays (tueOrdinal 1..4) => 4 reps
+          if ((day.isSaturday && day.satOrdinal <= 4) || (day.isTuesday && day.tueOrdinal <= 4)) {
+            return 4;
+          }
+          return 3;
+        }
+
+        if (presetKey === 'allSaturdays') {
+          // All 6 Saturdays => 4 reps; first 2 Tuesdays => 4 reps; remaining 4 Tuesdays => 3 reps
+          if (day.isSaturday) return 4;
+          if (day.isTuesday && day.tueOrdinal <= 2) return 4;
+          return 3;
+        }
+
+        if (presetKey === 'finalWeeks') {
+          // First 2 Saturdays & first 2 Tuesdays => 3 reps; last 4 Saturdays & last 4 Tuesdays => 4 reps
+          if ((day.isSaturday && day.satOrdinal >= 3) || (day.isTuesday && day.tueOrdinal >= 3)) {
+            return 4;
+          }
+          return 3;
+        }
+
+        // Default fallback
+        return 3;
+      });
+    }
+
+    // Application State
+    let state = {
+      preset: 'balanced',
+      targets: getPresetTargets('balanced'),
+      completedCounts: new Array(40).fill(0),
+      notes: new Array(40).fill(''),
+      filter: 'all',
+      showNotes: false,
+      hasCelebrated100: false
+    };
+
+    /**
+     * Loads persisted state safely from localStorage.
+     */
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+
+        if (parsed && typeof parsed === 'object') {
+          if (PRESET_INFO[parsed.preset]) {
+            state.preset = parsed.preset;
+          }
+          if (Array.isArray(parsed.targets) && parsed.targets.length === 40) {
+            state.targets = parsed.targets.map((n) => Math.max(0, Math.min(20, Number(n) || 0)));
+          } else {
+            state.targets = getPresetTargets(state.preset === 'custom' ? 'balanced' : state.preset);
+          }
+          if (Array.isArray(parsed.completedCounts) && parsed.completedCounts.length === 40) {
+            state.completedCounts = parsed.completedCounts.map((c, idx) =>
+              Math.max(0, Math.min(state.targets[idx], Number(c) || 0))
+            );
+          }
+          if (Array.isArray(parsed.notes) && parsed.notes.length === 40) {
+            state.notes = parsed.notes.map((s) => (typeof s === 'string' ? s : ''));
+          }
+          if (['all', 'tuesat', 'remaining', 'completed'].includes(parsed.filter)) {
+            state.filter = parsed.filter;
+          }
+          if (typeof parsed.showNotes === 'boolean') {
+            state.showNotes = parsed.showNotes;
+          }
+          if (typeof parsed.hasCelebrated100 === 'boolean') {
+            state.hasCelebrated100 = parsed.hasCelebrated100;
+          }
+        }
+      } catch (err) {
+        console.error('Could not load saved checklist state:', err);
+      }
+    }
+
+    /**
+     * Persists state to localStorage.
+     */
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.error('Could not save checklist state:', err);
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const banner = document.getElementById('toastBanner');
+      const msgEl = document.getElementById('toastMessage');
+      msgEl.textContent = message;
+      banner.classList.remove('opacity-0', 'translate-y-3');
+      banner.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add('opacity-0', 'translate-y-3');
+        banner.classList.remove('opacity-100', 'translate-y-0');
+      }, 2200);
+    }
+
+    /**
+     * Calculates cumulative target array and overall dashboard stats.
+     */
+    function computeMetrics() {
+      let runningTarget = 0;
+      const cumulativeTargets = state.targets.map((t) => {
+        runningTarget += t;
+        return runningTarget;
+      });
+
+      const plannedTotal = runningTarget;
+      let completedReps = 0;
+      let completedDays = 0;
+      let tueSatCompletedDays = 0;
+      let nextUnfinishedDay = null;
+
+      for (let i = 0; i < 40; i++) {
+        const target = state.targets[i];
+        const done = Math.min(state.completedCounts[i], target);
+        completedReps += done;
+
+        const isDayDone = target > 0 ? done >= target : true;
+        if (isDayDone) {
+          completedDays++;
+          if (BASE_DAYS[i].isTueOrSat) {
+            tueSatCompletedDays++;
+          }
+        } else if (!nextUnfinishedDay) {
+          nextUnfinishedDay = {
+            ...BASE_DAYS[i],
+            target,
+            done
+          };
+        }
+      }
+
+      const remainingDays = 40 - completedDays;
+      const percentage = plannedTotal > 0 ? Math.min(100, Math.round((completedReps / plannedTotal) * 100)) : 0;
+
+      return {
+        cumulativeTargets,
+        plannedTotal,
+        completedReps,
+        completedDays,
+        remainingDays,
+        tueSatCompletedDays,
+        nextUnfinishedDay,
+        percentage
+      };
+    }
+
+    /**
+     * Updates top summary dashboard, preset status badge, and filter tab counters.
+     */
+    function updateDashboardAndControls(metrics) {
+      // Repetitions & Days metrics
+      document.getElementById('completedRepsCount').textContent = metrics.completedReps;
+      document.getElementById('plannedTotalInline').textContent = metrics.plannedTotal;
+      document.getElementById('repPercentBadge').textContent = `${metrics.percentage}%`;
+      document.getElementById('completedDaysCount').textContent = metrics.completedDays;
+      document.getElementById('tueSatDoneBadge').textContent = `${metrics.tueSatCompletedDays}/12 Tue & Sat`;
+
+      // Progress Bar
+      document.getElementById('progressBarFill').style.width = `${metrics.percentage}%`;
+
+      // Next Upcoming Day
+      const nextTextEl = document.getElementById('nextUpcomingText');
+      const nextRepPillEl = document.getElementById('nextDayRepPill');
+      const jumpBtn = document.getElementById('jumpNextBtn');
+
+      if (metrics.nextUnfinishedDay) {
+        const nd = metrics.nextUnfinishedDay;
+        nextTextEl.textContent = `Day ${nd.dayNumber} • ${nd.weekday}, ${nd.shortDate}`;
+        nextRepPillEl.textContent = nd.done > 0 ? `${nd.done}/${nd.target} done` : `${nd.target} reps`;
+        jumpBtn.disabled = false;
+        jumpBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      } else {
+        nextTextEl.textContent = 'All 40 Days Completed!';
+        nextRepPillEl.textContent = `${metrics.completedReps}/${metrics.plannedTotal}`;
+        jumpBtn.disabled = true;
+        jumpBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      }
+
+      // Celebratory Banner
+      const celebBanner = document.getElementById('celebrationBanner');
+      const celebCountEl = document.getElementById('celebrationTargetCount');
+      if (metrics.plannedTotal === 100 && metrics.completedReps >= 100) {
+        celebCountEl.textContent = metrics.plannedTotal;
+        celebBanner.classList.remove('hidden');
+        if (!state.hasCelebrated100) {
+          state.hasCelebrated100 = true;
+          saveState();
+          showToast('Congratulations! 100/100 Mantra Repetitions Completed!');
+        }
+      } else {
+        celebBanner.classList.add('hidden');
+        if (metrics.completedReps < 100 && state.hasCelebrated100) {
+          state.hasCelebrated100 = false;
+        }
+      }
+
+      // Preset Selector & Description
+      const selector = document.getElementById('presetSelector');
+      selector.value = state.preset;
+      document.getElementById('presetDescription').textContent = PRESET_INFO[state.preset].description;
+
+      // Live Planned Total Status Badge
+      const plannedBadge = document.getElementById('plannedTotalBadge');
+      const plannedDot = document.getElementById('plannedStatusDot');
+      const plannedText = document.getElementById('plannedTotalText');
+      const diff = metrics.plannedTotal - 100;
+
+      if (diff === 0) {
+        plannedBadge.className =
+          'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition self-start sm:self-auto bg-emeraldSage-50 text-emeraldSage-700 border-emeraldSage-600/30';
+        plannedDot.className = 'w-2 h-2 rounded-full bg-emeraldSage-600';
+        plannedText.textContent = 'Planned Total: 100 / 100 ✓';
+      } else {
+        const diffLabel = diff > 0 ? `+${diff} over` : `${Math.abs(diff)} short`;
+        plannedBadge.className =
+          'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition self-start sm:self-auto bg-amber-50 text-amber-800 border-amber-400/50';
+        plannedDot.className = 'w-2 h-2 rounded-full bg-amber-500';
+        plannedText.textContent = `Planned Total: ${metrics.plannedTotal} / 100 (${diffLabel})`;
+      }
+
+      // Filter Tab Counts & Active Styling
+      document.getElementById('remainingTabCount').textContent = metrics.remainingDays;
+      document.getElementById('completedTabCount').textContent = metrics.completedDays;
+
+      document.querySelectorAll('.filter-tab').forEach((btn) => {
+        const isSelected = btn.dataset.filter === state.filter;
+        if (isSelected) {
+          btn.className =
+            'filter-tab px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer bg-indigoInk-900 text-white shadow-sm';
+        } else {
+          btn.className =
+            'filter-tab px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer bg-sand-100 text-indigoInk-800 hover:bg-sand-200/70';
+        }
+      });
+
+      // Toggle Notes Button Label
+      document.getElementById('toggleNotesLabel').textContent = state.showNotes
+        ? 'Hide Daily Notes'
+        : 'Show Daily Notes';
+    }
+
+    /**
+     * Renders the 40 day cards according to active filter and state.
+     */
+    function renderChecklist() {
+      const metrics = computeMetrics();
+      updateDashboardAndControls(metrics);
+
+      const container = document.getElementById('checklistContainer');
+      const isCustomMode = state.preset === 'custom';
+
+      const visibleItems = BASE_DAYS.map((day, idx) => {
+        const target = state.targets[idx];
+        const done = Math.min(state.completedCounts[idx], target);
+        const isCompleted = target > 0 ? done >= target : true;
+        const cumulative = metrics.cumulativeTargets[idx];
+        const note = state.notes[idx] || '';
+
+        return {
+          ...day,
+          idx,
+          target,
+          done,
+          isCompleted,
+          cumulative,
+          note
+        };
+      }).filter((item) => {
+        if (state.filter === 'tuesat') return item.isTueOrSat;
+        if (state.filter === 'remaining') return !item.isCompleted;
+        if (state.filter === 'completed') return item.isCompleted;
+        return true;
+      });
+
+      if (visibleItems.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl border border-sand-200 p-10 text-center">
+            <p class="font-serif text-lg font-semibold text-indigoInk-900">No days match this filter</p>
+            <p class="text-sm text-indigoInk-600 mt-1">Switch back to "All (40)" to view your full 40-day Sankalpa schedule.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const cardsHtml = visibleItems
+        .map((item) => {
+          const isNextUp =
+            metrics.nextUnfinishedDay && metrics.nextUnfinishedDay.dayNumber === item.dayNumber;
+
+          // Card border & background styling
+          let cardClasses =
+            'day-card rounded-2xl border p-4 sm:px-5 sm:py-4 transition-all duration-200 ';
+          if (item.isCompleted) {
+            cardClasses += 'bg-emeraldSage-50/45 border-emeraldSage-600/30';
+          } else if (isNextUp) {
+            cardClasses += 'bg-white border-saffron-500 ring-2 ring-saffron-500/20 shadow-sm';
+          } else if (item.isTueOrSat) {
+            cardClasses += 'bg-saffron-50/35 border-saffron-500/25 hover:border-saffron-500/45';
+          } else {
+            cardClasses += 'bg-white border-sand-200 hover:border-sand-300';
+          }
+
+          // Badges for Tuesday / Saturday & 4x Boost
+          let badgesHtml = '';
+          if (item.isTueOrSat) {
+            const dayTypeLabel = item.isSaturday ? 'Saturday' : 'Tuesday';
+            badgesHtml += `
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-saffron-100 text-saffron-700 border border-saffron-500/20">
+                ${dayTypeLabel}
+              </span>
+            `;
+          }
+          if (item.target >= 4) {
+            badgesHtml += `
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/15 text-amber-800 border border-amber-500/30">
+                ✦ ${item.target}x Boost
+              </span>
+            `;
+          } else if (item.target !== 2 && item.target !== 3) {
+            badgesHtml += `
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                ${item.target}x Custom
+              </span>
+            `;
+          }
+          if (isNextUp) {
+            badgesHtml += `
+              <span class="no-print inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-saffron-600 text-white">
+                Next
+              </span>
+            `;
+          }
+
+          // Individual Mantra Bead Buttons (1..target)
+          let beadsHtml = '';
+          if (item.target === 0) {
+            beadsHtml = `<span class="text-xs italic text-indigoInk-600 px-2">Rest / 0 reps</span>`;
+          } else {
+            for (let b = 1; b <= item.target; b++) {
+              const isBeadDone = b <= item.done;
+              const beadClasses = isBeadDone
+                ? 'bg-saffron-600 text-white border-saffron-600 shadow-xs scale-[1.02]'
+                : 'bg-sand-50 text-indigoInk-800 border-sand-300 hover:border-saffron-500 hover:bg-saffron-50';
+
+              beadsHtml += `
+                <button
+                  type="button"
+                  data-action="toggle-bead"
+                  data-idx="${item.idx}"
+                  data-bead="${b}"
+                  aria-label="Day ${item.dayNumber} repetition ${b} of ${item.target}${isBeadDone ? ' (completed)' : ''}"
+                  aria-pressed="${isBeadDone}"
+                  class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-2 font-semibold text-xs sm:text-sm flex items-center justify-center transition-all active:scale-90 cursor-pointer ${beadClasses}"
+                >
+                  ${
+                    isBeadDone
+                      ? `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>`
+                      : b
+                  }
+                </button>
+              `;
+            }
+          }
+
+          // Custom Make-Up Mode +/- Target Controls
+          const customStepperHtml = isCustomMode
+            ? `
+              <div class="no-print inline-flex items-center gap-1 bg-sand-100 rounded-xl p-1 border border-sand-300" title="Adjust daily target repetitions">
+                <button
+                  type="button"
+                  data-action="dec-target"
+                  data-idx="${item.idx}"
+                  aria-label="Decrease target repetitions for Day ${item.dayNumber}"
+                  class="w-7 h-7 rounded-lg bg-white hover:bg-sand-50 text-indigoInk-900 font-bold text-sm flex items-center justify-center border border-sand-200 active:scale-95 cursor-pointer"
+                >−</button>
+                <span class="px-1.5 text-xs font-bold text-indigoInk-900 min-w-[2.5rem] text-center">${item.target}x</span>
+                <button
+                  type="button"
+                  data-action="inc-target"
+                  data-idx="${item.idx}"
+                  aria-label="Increase target repetitions for Day ${item.dayNumber}"
+                  class="w-7 h-7 rounded-lg bg-white hover:bg-sand-50 text-indigoInk-900 font-bold text-sm flex items-center justify-center border border-sand-200 active:scale-95 cursor-pointer"
+                >+</button>
+              </div>
+            `
+            : '';
+
+          // Optional Daily Note Input
+          const noteSectionHtml =
+            state.showNotes || item.note.trim().length > 0
+              ? `
+                <div class="mt-3 pt-2.5 border-t border-sand-200/70">
+                  <input
+                    type="text"
+                    data-action="edit-note"
+                    data-idx="${item.idx}"
+                    value="${escapeHtml(item.note)}"
+                    placeholder="Add a brief reflection or time of practice for Day ${item.dayNumber}..."
+                    aria-label="Note for Day ${item.dayNumber}"
+                    class="w-full text-xs bg-sand-50/70 focus:bg-white text-indigoInk-800 placeholder-indigoInk-600/50 rounded-lg px-3 py-1.5 border border-sand-200 focus:outline-none focus:border-saffron-500 transition"
+                  />
+                </div>
+              `
+              : '';
+
+          return `
+            <article id="day-card-${item.dayNumber}" class="${cardClasses}">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <!-- Left: Master Day Checkbox + Day Number, Date & Badges -->
+                <div class="flex items-start sm:items-center gap-3">
+                  <button
+                    type="button"
+                    data-action="toggle-day"
+                    data-idx="${item.idx}"
+                    aria-label="Mark all repetitions for Day ${item.dayNumber} as ${item.isCompleted ? 'incomplete' : 'complete'}"
+                    aria-pressed="${item.isCompleted}"
+                    class="mt-0.5 sm:mt-0 w-7 h-7 rounded-lg border-2 flex items-center justify-center shrink-0 transition cursor-pointer ${
+                      item.isCompleted
+                        ? 'bg-emeraldSage-600 border-emeraldSage-600 text-white shadow-xs'
+                        : 'bg-white border-sand-300 hover:border-emeraldSage-600 text-transparent'
+                    }"
+                  >
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </button>
+
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="text-xs font-bold uppercase tracking-wider text-indigoInk-600">
+                        Day ${item.dayNumber}
+                      </span>
+                      <span class="text-sm sm:text-base font-semibold ${
+                        item.isCompleted ? 'line-through text-indigoInk-600' : 'text-indigoInk-900'
+                      }">
+                        ${item.weekday}, ${item.formattedDate}
+                      </span>
+                      ${badgesHtml}
+                    </div>
+                    <div class="mt-0.5 flex items-center gap-3 text-xs text-indigoInk-600">
+                      <span>Daily Target: <strong class="text-indigoInk-900">${item.target} ${
+            item.target === 1 ? 'rep' : 'reps'
+          }</strong></span>
+                      <span>•</span>
+                      <span>Cumulative Target: <strong class="${
+                        item.cumulative === 100 ? 'text-emeraldSage-700' : 'text-indigoInk-900'
+                      }">${item.cumulative} / 100</strong></span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Right: Custom Stepper (if active) + Individual Mantra Beads -->
+                <div class="flex items-center justify-between sm:justify-end gap-3 pl-10 sm:pl-0">
+                  ${customStepperHtml}
+                  <div class="flex items-center gap-1.5 flex-wrap" role="group" aria-label="Mantra beads for Day ${item.dayNumber}">
+                    ${beadsHtml}
+                  </div>
+                </div>
+              </div>
+              ${noteSectionHtml}
+            </article>
+          `;
+        })
+        .join('');
+
+      container.innerHTML = cardsHtml;
+    }
+
+    /**
+     * Escapes HTML attributes safely for note inputs.
+     */
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    /**
+     * Event Delegation for Checklist Interactions
+     */
+    function setupEventListeners() {
+      const container = document.getElementById('checklistContainer');
+
+      container.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+
+        const action = btn.dataset.action;
+        const idx = Number(btn.dataset.idx);
+        if (Number.isNaN(idx) || idx < 0 || idx >= 40) return;
+
+        if (action === 'toggle-bead') {
+          const beadNum = Number(btn.dataset.bead);
+          const current = state.completedCounts[idx];
+          // Tapping the highest completed bead unchecks it; otherwise sets completed count to beadNum
+          if (current === beadNum) {
+            state.completedCounts[idx] = beadNum - 1;
+          } else {
+            state.completedCounts[idx] = beadNum;
+          }
+          saveState();
+          renderChecklist();
+        } else if (action === 'toggle-day') {
+          const target = state.targets[idx];
+          const isDone = state.completedCounts[idx] >= target;
+          state.completedCounts[idx] = isDone ? 0 : target;
+          saveState();
+          renderChecklist();
+        } else if (action === 'inc-target') {
+          if (state.targets[idx] < 12) {
+            state.targets[idx] += 1;
+            saveState();
+            renderChecklist();
+          }
+        } else if (action === 'dec-target') {
+          if (state.targets[idx] > 0) {
+            state.targets[idx] -= 1;
+            if (state.completedCounts[idx] > state.targets[idx]) {
+              state.completedCounts[idx] = state.targets[idx];
+            }
+            saveState();
+            renderChecklist();
+          }
+        }
+      });
+
+      // Daily Note input handler
+      container.addEventListener('input', (e) => {
+        const input = e.target.closest('[data-action="edit-note"]');
+        if (!input) return;
+        const idx = Number(input.dataset.idx);
+        if (!Number.isNaN(idx) && idx >= 0 && idx < 40) {
+          state.notes[idx] = input.value;
+          saveState();
+        }
+      });
+
+      // Preset Selector Change
+      document.getElementById('presetSelector').addEventListener('change', (e) => {
+        const newPreset = e.target.value;
+        state.preset = newPreset;
+
+        if (newPreset !== 'custom') {
+          const newTargets = getPresetTargets(newPreset);
+          state.targets = newTargets;
+          // Preserve completed repetitions up to each day's new target
+          state.completedCounts = state.completedCounts.map((done, i) => Math.min(done, newTargets[i]));
+        }
+
+        saveState();
+        renderChecklist();
+        showToast(`Switched to ${PRESET_INFO[newPreset].label}`);
+      });
+
+      // Filter Tabs
+      document.querySelectorAll('.filter-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          state.filter = tab.dataset.filter;
+          saveState();
+          renderChecklist();
+        });
+      });
+
+      // Show / Hide Daily Notes
+      document.getElementById('toggleNotesBtn').addEventListener('click', () => {
+        state.showNotes = !state.showNotes;
+        saveState();
+        renderChecklist();
+      });
+
+      // Jump to Next Unfinished Day
+      document.getElementById('jumpNextBtn').addEventListener('click', () => {
+        const metrics = computeMetrics();
+        if (!metrics.nextUnfinishedDay) return;
+
+        // If current filter hides the next unfinished day, switch to 'all' first
+        if (state.filter === 'completed' || (state.filter === 'tuesat' && !metrics.nextUnfinishedDay.isTueOrSat)) {
+          state.filter = 'all';
+          saveState();
+          renderChecklist();
+        }
+
+        const cardEl = document.getElementById(`day-card-${metrics.nextUnfinishedDay.dayNumber}`);
+        if (cardEl) {
+          const headerOffset = 185;
+          const elementPosition = cardEl.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+          window.scrollTo({
+            top: Math.max(0, offsetPosition),
+            behavior: 'smooth'
+          });
+
+          cardEl.classList.remove('highlight-pulse');
+          void cardEl.offsetWidth; // trigger reflow
+          cardEl.classList.add('highlight-pulse');
+        }
+      });
+
+      // Export / Print Checklist
+      document.getElementById('printBtn').addEventListener('click', () => {
+        window.print();
+      });
+
+      // Reset Confirmation Modal Controls
+      const resetModal = document.getElementById('resetModal');
+      document.getElementById('resetBtn').addEventListener('click', () => {
+        resetModal.classList.remove('hidden');
+        resetModal.classList.add('flex');
+      });
+
+      document.getElementById('cancelResetBtn').addEventListener('click', () => {
+        resetModal.classList.add('hidden');
+        resetModal.classList.remove('flex');
+      });
+
+      resetModal.addEventListener('click', (e) => {
+        if (e.target === resetModal) {
+          resetModal.classList.add('hidden');
+          resetModal.classList.remove('flex');
+        }
+      });
+
+      document.getElementById('confirmResetBtn').addEventListener('click', () => {
+        state = {
+          preset: 'balanced',
+          targets: getPresetTargets('balanced'),
+          completedCounts: new Array(40).fill(0),
+          notes: new Array(40).fill(''),
+          filter: 'all',
+          showNotes: false,
+          hasCelebrated100: false
+        };
+        saveState();
+        renderChecklist();
+        resetModal.classList.add('hidden');
+        resetModal.classList.remove('flex');
+        showToast('Checklist reset to Day 1');
+      });
+    }
+
+    // Initialize Application
+    loadState();
+    setupEventListeners();
+    renderChecklist();
+  </script>
+</body>
+</html>
